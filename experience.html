@@ -1,0 +1,320 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Professional Experience - Sai Srikrishna Teja</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			.experience-section {
+				margin: 2em 0;
+				padding: 2em;
+				border-left: 4px solid #fd5750;
+				background: rgba(253, 87, 80, 0.05);
+				transition: all 0.3s ease;
+			}
+
+			.experience-section:hover {
+				transform: translateX(10px);
+				box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+			}
+
+			.experience-header {
+				display: flex;
+				justify-content: space-between;
+				align-items: start;
+				margin-bottom: 1em;
+				flex-wrap: wrap;
+				gap: 1em;
+			}
+
+			.experience-title {
+				margin: 0;
+				color: #fd5750;
+				font-size: 1.5em;
+				font-weight: 700;
+			}
+
+			.experience-company {
+				margin: 0.5em 0 0 0;
+				color: #2e3440;
+				font-size: 1.2em;
+				font-weight: 600;
+			}
+
+			.experience-date {
+				color: #888;
+				font-size: 1em;
+				white-space: nowrap;
+				font-style: italic;
+			}
+
+			.experience-location {
+				color: #999;
+				font-size: 0.95em;
+				margin-top: 0.5em;
+			}
+
+			.experience-highlights {
+				margin: 1.5em 0 0 0;
+				padding-left: 2em;
+			}
+
+			.experience-highlights li {
+				margin: 0.8em 0;
+				color: #555;
+				line-height: 1.6;
+				list-style: none;
+			}
+
+			.experience-highlights li:before {
+				content: "▸";
+				color: #fd5750;
+				font-weight: bold;
+				margin-right: 1em;
+				margin-left: -2em;
+			}
+
+			.skills-container {
+				margin-top: 1.5em;
+				padding: 1em;
+				background: #f5f5f5;
+				border-radius: 5px;
+			}
+
+			.skills-label {
+				color: #fd5750;
+				font-weight: 600;
+				margin-bottom: 0.5em;
+				font-size: 0.95em;
+			}
+
+			.skill-tags {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.5em;
+			}
+
+			.skill-tag {
+				display: inline-block;
+				background: #fd5750;
+				color: white;
+				padding: 0.3em 0.8em;
+				border-radius: 20px;
+				font-size: 0.85em;
+				font-weight: 600;
+			}
+
+			.experience-container {
+				max-width: 900px;
+				margin: 0 auto;
+			}
+
+			.section-title {
+				text-align: center;
+				margin-bottom: 3em;
+				margin-top: 2em;
+			}
+
+			.section-title h1 {
+				color: #2e3440;
+				font-size: 2.5em;
+				margin-bottom: 0.5em;
+			}
+
+			.section-title p {
+				color: #888;
+				font-size: 1.1em;
+			}
+
+			@media (max-width: 768px) {
+				.experience-header {
+					flex-direction: column;
+				}
+
+				.experience-section {
+					padding: 1.5em;
+				}
+
+				.section-title h1 {
+					font-size: 2em;
+				}
+			}
+		</style>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper" class="fade-in">
+
+				<!-- Header -->
+					<header id="header">
+						<a href="index.html" class="logo">KT</a>
+					</header>
+
+				<!-- Nav -->
+					<nav id="nav">
+						<ul class="links">
+							<li><a href="index.html">About Me</a></li>
+							<li class="active"><a href="experience.html">Professional Experience</a></li>
+						</ul>
+						<ul class="icons">
+							<li><a href="https://www.linkedin.com/in/krishna-teja-706a07139/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/SaiSrikrishnaTeja" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Professional Experience Section -->
+						<div class="experience-container">
+							<div class="section-title">
+								<h1>Professional Experience</h1>
+								<p>6+ Years of Full SDLC Development | Scaling Web Applications & Microservices</p>
+							</div>
+
+							<!-- Intuit -->
+							<article class="experience-section">
+								<div class="experience-header">
+									<div>
+										<h2 class="experience-title">Software Engineer II</h2>
+										<p class="experience-company">Intuit</p>
+										<p class="experience-location">Atlanta, GA</p>
+									</div>
+									<span class="experience-date">Nov 2025 – Present</span>
+								</div>
+								<ul class="experience-highlights">
+									<li>Built customer-facing SMS and WhatsApp registration frontends in <strong>React/TypeScript</strong> on Intuit's AppFabric, improving load time by <strong>20%</strong> with country-specific validation for 10+ international markets</li>
+									<li>Engineered backend services in <strong>Java/Spring Boot, Go, and PHP</strong> exposing <strong>REST and gRPC (Twirp) APIs</strong> with Pulsar/Kafka consumers, released dark behind IXP feature flags</li>
+									<li>Worked across <strong>GCP Spanner SQL, AWS DynamoDB and MySQL</strong> database solutions. Currently leading migration from GCP to AWS infrastructure</li>
+									<li>Led live migration of inbound-message processing from <strong>Go on GCP to Spring Boot on AWS</strong>, improving latency by <strong>15%</strong> using shadow-mode dual-traffic comparison</li>
+									<li>Served in production on-call for messaging platform, triaging delivery failures with <strong>Splunk and Bugsnag</strong>, resolved TSE escalations for brand registration and delivery</li>
+									<li>Led backend delivery of multi-channel consent-management platform for SMS/WhatsApp across <strong>27 locales</strong> with server-side HTML sanitization</li>
+									<li>Reduced on-call noise and MTTR by adding PagerDuty alerting for stuck messages via GCP Cloud Functions and Wavefront metrics</li>
+									<li>Proficient in AI-Assisted engineering with <strong>Claude Code, Cursor, OpenAI Codex, Devin</strong> for feature delivery and code reviews</li>
+									<li>Remediated stored XSS vulnerabilities in customer-facing surfaces and hardened consent-template inputs against markup injection</li>
+									<li>Authored technical specifications for inbound processing, consent configuration, and SDK subscriptions; conducted SMS/WhatsApp API parity analysis shaping team roadmap</li>
+								</ul>
+								<div class="skills-container">
+									<div class="skills-label">KEY TECHNOLOGIES</div>
+									<div class="skill-tags">
+										<span class="skill-tag">React/TypeScript</span>
+										<span class="skill-tag">Java/Spring Boot</span>
+										<span class="skill-tag">Go</span>
+										<span class="skill-tag">PHP</span>
+										<span class="skill-tag">AWS</span>
+										<span class="skill-tag">GCP</span>
+										<span class="skill-tag">Kafka/Pulsar</span>
+										<span class="skill-tag">gRPC</span>
+										<span class="skill-tag">Cloud Functions</span>
+									</div>
+								</div>
+							</article>
+
+							<!-- FHLBank -->
+							<article class="experience-section">
+								<div class="experience-header">
+									<div>
+										<h2 class="experience-title">Sr. Software Developer</h2>
+										<p class="experience-company">FHLBank</p>
+										<p class="experience-location">Pittsburgh, PA</p>
+									</div>
+									<span class="experience-date">Jan 2023 – Oct 2025</span>
+								</div>
+								<ul class="experience-highlights">
+									<li>Designed and developed microservices using <strong>Java 17, Spring Boot, Spring Cloud, and Hibernate</strong>, improving API response time by <strong>20%</strong></li>
+									<li>Led <strong>Spring Boot upgrade from 2.7.7 to 3.2.3</strong> and <strong>SVN-to-Git migration</strong>, enabling parallel development and simultaneous releases across teams</li>
+									<li>Contributed to on-premises to <strong>AWS migration</strong>, automating infrastructure provisioning using <strong>Terraform, CloudFormation, Docker, Kubernetes, and Helm</strong></li>
+									<li>Integrated Spring REST APIs with <strong>Angular 17</strong>, implemented token-based authentication, IAM and RBAC policies, optimized <strong>Oracle SQL queries</strong> and stored procedures</li>
+									<li>Automated <strong>CI/CD pipelines using Jenkins and Maven</strong>, conducted rigorous code reviews, mentored junior developers, resolved SonarQube issues reducing production defects by <strong>15%</strong></li>
+									<li>Drove adoption of Agile practices and established code quality standards across the development team</li>
+								</ul>
+								<div class="skills-container">
+									<div class="skills-label">KEY TECHNOLOGIES</div>
+									<div class="skill-tags">
+										<span class="skill-tag">Java 17</span>
+										<span class="skill-tag">Spring Boot</span>
+										<span class="skill-tag">Spring Cloud</span>
+										<span class="skill-tag">Angular 17</span>
+										<span class="skill-tag">AWS</span>
+										<span class="skill-tag">Docker</span>
+										<span class="skill-tag">Kubernetes</span>
+										<span class="skill-tag">Terraform</span>
+										<span class="skill-tag">Jenkins</span>
+										<span class="skill-tag">Oracle SQL</span>
+									</div>
+								</div>
+							</article>
+
+							<!-- Philips Healthcare -->
+							<article class="experience-section">
+								<div class="experience-header">
+									<div>
+										<h2 class="experience-title">Software Engineer II</h2>
+										<p class="experience-company">Philips Healthcare</p>
+										<p class="experience-location">Pittsburgh, PA</p>
+									</div>
+									<span class="experience-date">Jan 2020 – Dec 2022</span>
+								</div>
+								<ul class="experience-highlights">
+									<li>Developed microservices and REST APIs using <strong>Java, Spring Boot, Spring Cloud, and Spring MVC</strong>, integrating reusable and responsive React components</li>
+									<li>Contributed to migration of legacy <strong>.NET application (DreamMapper) to Spring Boot (Care Orchestrator)</strong>, targeting <strong>25% reduction</strong> in legacy dependencies</li>
+									<li>Containerized and deployed microservices using <strong>Docker, AWS EKS, Kubernetes, and Helm</strong>, leveraging <strong>Istio and AWS App Mesh</strong> for traffic routing and observability</li>
+									<li>Optimized SQL queries, developed comprehensive unit and integration tests using <strong>JUnit 5 and Mockito</strong>, addressed SonarQube issues through code reviews, reducing defects by <strong>10%</strong></li>
+									<li>Collaborated with cross-functional teams to design scalable healthcare solutions serving millions of users</li>
+								</ul>
+								<div class="skills-container">
+									<div class="skills-label">KEY TECHNOLOGIES</div>
+									<div class="skill-tags">
+										<span class="skill-tag">Java</span>
+										<span class="skill-tag">Spring Boot</span>
+										<span class="skill-tag">React</span>
+										<span class="skill-tag">AWS EKS</span>
+										<span class="skill-tag">Kubernetes</span>
+										<span class="skill-tag">Docker</span>
+										<span class="skill-tag">Istio</span>
+										<span class="skill-tag">JUnit 5</span>
+										<span class="skill-tag">Mockito</span>
+									</div>
+								</div>
+							</article>
+
+						</div>
+
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+
+						<section class="split contact">
+							<section>
+								<h3>Email</h3>
+								<p><a href="mailto:gudimetta.krishnateja@outlook.com">gudimetta.krishnateja@outlook.com</a></p>
+							</section>
+							<section>
+								<h3>Social</h3>
+								<ul class="icons alt">
+									<li><a href="https://twitter.com/iamKT0710" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
+									<li><a href="https://www.facebook.com/krishna.teja.0710/" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
+									<li><a href="https://www.linkedin.com/in/krishna-teja-706a07139/" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/SaiSrikrishnaTeja" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+								</ul>
+							</section>
+						</section>
+					</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
