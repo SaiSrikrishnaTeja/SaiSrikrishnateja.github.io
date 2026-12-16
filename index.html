@@ -7,22 +7,32 @@
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<style>
-			/* Modern Design System */
 			:root {
 				--primary: #0066ff;
 				--accent: #00d4ff;
-				--dark: #0a0e27;
-				--darker: #05080f;
-				--text: #e8ecf1;
-				--text-muted: #a0aac0;
-				--card-bg: #111827;
-				--border: #1f2937;
+				--dark: #0f1419;
+				--darker: #0a0d12;
+				--text: #f0f4f8;
+				--text-muted: #b4bcc8;
+				--card-bg: #161b23;
+				--border: #30363d;
+				--success: #3fb950;
+			}
+
+			* {
+				box-sizing: border-box;
+			}
+
+			html, body {
+				margin: 0;
+				padding: 0;
 			}
 
 			body {
 				background: linear-gradient(135deg, var(--darker) 0%, var(--dark) 100%);
 				color: var(--text);
-				font-family: 'Segoe UI', Trebuchet MS, sans-serif;
+				font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+				line-height: 1.6;
 			}
 
 			#wrapper {
@@ -31,144 +41,102 @@
 
 			/* Header */
 			#header {
-				background: rgba(10, 14, 39, 0.8);
-				backdrop-filter: blur(10px);
+				background: rgba(15, 20, 25, 0.9);
+				backdrop-filter: blur(12px);
 				border-bottom: 1px solid var(--border);
 				padding: 1.5em 2em;
 				position: sticky;
 				top: 0;
-				z-index: 100;
+				z-index: 1000;
 			}
 
 			#header .logo {
-				background: linear-gradient(135deg, var(--primary), var(--accent));
+				background: linear-gradient(135deg, #00d4ff, #0066ff);
 				-webkit-background-clip: text;
 				-webkit-text-fill-color: transparent;
 				background-clip: text;
-				font-weight: 800;
+				font-weight: 900;
 				font-size: 1.8em;
 				letter-spacing: -0.5px;
 			}
 
 			/* Navigation */
 			#nav {
-				background: rgba(10, 14, 39, 0.8);
-				backdrop-filter: blur(10px);
+				background: rgba(15, 20, 25, 0.9);
+				backdrop-filter: blur(12px);
 				border-bottom: 1px solid var(--border);
 				padding: 0 2em;
 			}
 
 			#nav .links {
-				gap: 3em;
+				gap: 2.5em;
 			}
 
 			#nav .links a {
 				color: var(--text-muted);
 				transition: all 0.3s ease;
-				font-weight: 500;
+				font-weight: 600;
 				text-transform: uppercase;
-				font-size: 0.85em;
-				letter-spacing: 0.5px;
+				font-size: 0.8em;
+				letter-spacing: 0.8px;
 			}
 
 			#nav .links a:hover,
 			#nav .links li.active a {
-				color: var(--accent);
-				border-bottom: 2px solid var(--accent);
+				color: #00d4ff;
+				border-bottom: 2px solid #00d4ff;
 			}
 
 			/* Intro Section */
 			#intro {
-				padding: 100px 2em;
+				padding: 120px 2em;
 				text-align: center;
-				background: linear-gradient(180deg, rgba(0, 102, 255, 0.1) 0%, rgba(0, 212, 255, 0.05) 100%);
+				background: linear-gradient(180deg, rgba(0, 102, 255, 0.08) 0%, rgba(0, 212, 255, 0.04) 100%);
 				border-bottom: 1px solid var(--border);
 			}
 
 			#intro h1 {
-				font-size: 3.5em;
-				margin-bottom: 0.5em;
-				background: linear-gradient(135deg, var(--accent), var(--primary));
+				font-size: 4em;
+				margin: 0 0 0.5em 0;
+				background: linear-gradient(135deg, #00d4ff, #0066ff);
 				-webkit-background-clip: text;
 				-webkit-text-fill-color: transparent;
 				background-clip: text;
-				font-weight: 800;
-				letter-spacing: -1px;
+				font-weight: 900;
+				letter-spacing: -2px;
 			}
 
 			#intro p {
 				font-size: 1.3em;
 				color: var(--text-muted);
-				margin-bottom: 2em;
+				margin: 0;
+				font-weight: 300;
 			}
 
 			/* Main Content */
 			#main {
-				padding: 4em 2em;
-				max-width: 1200px;
+				padding: 5em 2em;
+				max-width: 1100px;
 				margin: 0 auto;
 			}
 
-			/* Featured Post */
-			.post.featured {
-				background: linear-gradient(135deg, rgba(0, 102, 255, 0.1) 0%, rgba(0, 212, 255, 0.05) 100%);
-				border: 1px solid var(--border);
-				border-radius: 12px;
-				padding: 3em;
-				margin-bottom: 4em;
-				box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-			}
-
-			.post.featured header {
-				margin-bottom: 2em;
-			}
-
-			.post.featured h2 {
+			/* Section Heading */
+			h2.section-heading {
 				font-size: 2.5em;
-				color: var(--text);
-				margin-bottom: 0.5em;
-			}
-
-			.post.featured h2 a {
-				color: var(--text);
-				text-decoration: none;
-			}
-
-			.post.featured h2 a:hover {
-				color: var(--accent);
-			}
-
-			.post.featured p {
-				color: var(--text-muted);
-				font-size: 1.1em;
-			}
-
-			.post.featured .image {
-				margin: 2em 0;
-				border-radius: 8px;
-				overflow: hidden;
-			}
-
-			.post.featured .image img {
-				transition: transform 0.3s ease;
-			}
-
-			.post.featured:hover .image img {
-				transform: scale(1.02);
-			}
-
-			/* Section Title */
-			.section-heading {
-				font-size: 2.5em;
-				margin: 2em 0 1em 0;
+				margin: 3em 0 1em 0;
 				color: var(--text);
 				font-weight: 800;
+				background: linear-gradient(135deg, #00d4ff, #0066ff);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+				background-clip: text;
 			}
 
-			.section-subheading {
+			.section-desc {
 				color: var(--text-muted);
 				font-size: 1.1em;
-				margin-bottom: 2em;
+				margin-bottom: 2.5em;
+				font-weight: 300;
 			}
 
 			/* Experience Cards */
@@ -176,47 +144,87 @@
 				background: var(--card-bg);
 				border: 1px solid var(--border);
 				border-radius: 12px;
-				padding: 2em;
-				margin-bottom: 2em;
+				padding: 2.5em;
+				margin-bottom: 2.5em;
 				transition: all 0.3s ease;
-				cursor: pointer;
 			}
 
 			.experience-card:hover {
-				border-color: var(--accent);
-				box-shadow: 0 10px 40px rgba(0, 212, 255, 0.1);
-				transform: translateY(-5px);
+				border-color: #00d4ff;
+				box-shadow: 0 15px 50px rgba(0, 212, 255, 0.1);
+				transform: translateY(-3px);
 			}
 
-			.experience-card .role {
-				color: var(--accent);
-				font-weight: 700;
-				font-size: 1.3em;
-				margin-bottom: 0.3em;
+			.exp-header {
+				display: flex;
+				justify-content: space-between;
+				align-items: start;
+				margin-bottom: 1.5em;
+				gap: 2em;
+				flex-wrap: wrap;
 			}
 
-			.experience-card .company {
-				color: var(--text);
-				font-weight: 600;
+			.exp-title {
+				font-size: 1.5em;
+				font-weight: 800;
+				color: #00d4ff;
+				margin: 0;
+			}
+
+			.exp-company {
 				font-size: 1.1em;
+				font-weight: 700;
+				color: var(--text);
+				margin: 0.3em 0 0 0;
 			}
 
-			.experience-card .date {
+			.exp-location {
+				font-size: 0.95em;
 				color: var(--text-muted);
-				font-size: 0.9em;
-				margin-top: 0.5em;
+				margin: 0.3em 0 0 0;
 			}
 
-			.experience-card .highlight {
-				color: var(--accent);
+			.exp-date {
+				color: var(--text-muted);
+				font-size: 0.95em;
+				white-space: nowrap;
 				font-weight: 600;
 			}
 
-			/* Posts Grid */
+			.exp-bullets {
+				margin: 1.5em 0 0 0;
+				padding: 0;
+				list-style: none;
+			}
+
+			.exp-bullets li {
+				margin: 1em 0;
+				padding-left: 2em;
+				position: relative;
+				color: var(--text-muted);
+				font-size: 0.95em;
+				line-height: 1.7;
+			}
+
+			.exp-bullets li:before {
+				content: "→";
+				color: #00d4ff;
+				font-weight: bold;
+				position: absolute;
+				left: 0;
+				top: 0;
+			}
+
+			.exp-bullets strong {
+				color: #00d4ff;
+				font-weight: 700;
+			}
+
+			/* Projects Grid */
 			.posts {
 				display: grid;
-				grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-				gap: 2em;
+				grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+				gap: 2.5em;
 				margin: 3em 0;
 			}
 
@@ -229,14 +237,15 @@
 			}
 
 			.posts article:hover {
-				border-color: var(--accent);
-				box-shadow: 0 15px 50px rgba(0, 212, 255, 0.15);
+				border-color: #00d4ff;
+				box-shadow: 0 20px 60px rgba(0, 212, 255, 0.12);
 				transform: translateY(-8px);
 			}
 
 			.posts article .image {
-				height: 220px;
+				height: 240px;
 				overflow: hidden;
+				background: linear-gradient(135deg, rgba(0, 102, 255, 0.1), rgba(0, 212, 255, 0.05));
 			}
 
 			.posts article .image img {
@@ -247,11 +256,11 @@
 			}
 
 			.posts article:hover .image img {
-				transform: scale(1.05);
+				transform: scale(1.08);
 			}
 
 			.posts article header {
-				padding: 1.5em;
+				padding: 2em;
 				border-bottom: 1px solid var(--border);
 			}
 
@@ -259,95 +268,74 @@
 				font-size: 1.3em;
 				margin: 0 0 0.5em 0;
 				color: var(--text);
+				font-weight: 800;
 			}
 
 			.posts article h2 a {
 				color: var(--text);
 				text-decoration: none;
+				transition: color 0.3s ease;
 			}
 
 			.posts article h2 a:hover {
-				color: var(--accent);
+				color: #00d4ff;
 			}
 
 			.posts article p {
 				color: var(--text-muted);
 				margin: 0;
-				padding: 1.5em;
+				padding: 2em;
 				font-size: 0.95em;
-				line-height: 1.6;
+				line-height: 1.8;
 			}
 
 			.posts .button {
-				background: linear-gradient(135deg, var(--primary), var(--accent));
-				color: white;
-				border: none;
-				padding: 0.8em 1.5em;
-				border-radius: 6px;
-				font-weight: 600;
-				transition: all 0.3s ease;
-				cursor: pointer;
-			}
-
-			.posts .button:hover {
-				transform: scale(1.05);
-				box-shadow: 0 10px 25px rgba(0, 102, 255, 0.3);
-			}
-
-			/* Button Styling */
-			.button {
-				background: linear-gradient(135deg, var(--primary), var(--accent));
+				background: linear-gradient(135deg, #0066ff, #00d4ff);
 				color: white;
 				border: none;
 				padding: 0.9em 2em;
-				border-radius: 8px;
-				font-weight: 600;
-				font-size: 1em;
-				transition: all 0.3s ease;
+				margin: 0 2em 2em 2em;
+				border-radius: 6px;
+				font-weight: 700;
+				font-size: 0.9em;
 				cursor: pointer;
+				transition: all 0.3s ease;
 				text-decoration: none;
 				display: inline-block;
 			}
 
-			.button:hover {
+			.posts .button:hover {
 				transform: scale(1.05);
 				box-shadow: 0 15px 40px rgba(0, 102, 255, 0.4);
 			}
 
-			.button.large {
-				padding: 1.2em 2.5em;
-				font-size: 1.1em;
-			}
-
 			/* Footer */
 			#footer {
-				background: rgba(5, 8, 15, 0.8);
+				background: rgba(10, 13, 18, 0.9);
 				border-top: 1px solid var(--border);
-				padding: 3em 2em;
-				margin-top: 4em;
+				padding: 4em 2em;
+				margin-top: 5em;
 			}
 
 			#footer h3 {
-				color: var(--accent);
+				color: #00d4ff;
 				margin-bottom: 1em;
+				font-weight: 800;
 			}
 
 			#footer p {
 				color: var(--text-muted);
+				margin: 0;
 			}
 
 			#footer a {
-				color: var(--accent);
+				color: #00d4ff;
 				text-decoration: none;
 				transition: color 0.3s ease;
 			}
 
 			#footer a:hover {
-				color: var(--text);
-			}
-
-			.icons {
-				gap: 1.5em;
+				color: #58a6ff;
 			}
 
 			.icons a {
@@ -356,33 +344,36 @@
 			}
 
 			.icons a:hover {
-				color: var(--accent);
+				color: #00d4ff;
 			}
 
-			/* Responsive */
 			@media (max-width: 768px) {
 				#intro h1 {
-					font-size: 2.2em;
+					font-size: 2.5em;
 				}
 
 				#intro p {
 					font-size: 1em;
 				}
 
-				.section-heading {
+				h2.section-heading {
 					font-size: 1.8em;
+				}
+
+				.exp-header {
+					flex-direction: column;
 				}
 
 				.posts {
 					grid-template-columns: 1fr;
 				}
 
-				.post.featured {
-					padding: 1.5em;
+				#main {
+					padding: 3em 1em;
 				}
 
-				#main {
-					padding: 2em 1em;
+				.experience-card {
+					padding: 1.5em;
 				}
 			}
 		</style>
@@ -419,43 +410,76 @@
 				<!-- Main -->
 					<div id="main">
 
-						<!-- Professional Experience Featured -->
-						<div class="post featured">
-							<header class="major">
-								<h2>Crafting Scalable Solutions at Scale</h2>
-								<p>Currently building innovative messaging platforms at Intuit, with expertise in cloud architecture, microservices, and modern web technologies.</p>
-							</header>
-							<a href="#" class="image main"><img src="images/DSC_0096.JPG" alt="Sai Srikrishna Teja" /></a>
-						</div>
-
 						<!-- Professional Experience Section -->
 						<h2 class="section-heading">Professional Experience</h2>
-						<p class="section-subheading">6+ years building production systems that scale</p>
+						<p class="section-desc">6+ years building production systems that scale across cloud platforms</p>
 
+						<!-- Intuit -->
 						<div class="experience-card">
-							<div class="role">Software Engineer II</div>
-							<div class="company">🏢 Intuit | Atlanta, GA</div>
-							<div class="date">Nov 2025 – Present</div>
-							<p style="margin-top: 1em; color: var(--text-muted);">Building customer-facing <span class="highlight">SMS/WhatsApp registration frontends</span> in React/TypeScript. Engineering backend services in Java/Spring Boot and Go with gRPC APIs. Leading cloud migrations between GCP and AWS with <span class="highlight">20% load improvement</span> and <span class="highlight">15% latency reduction</span>.</p>
+							<div class="exp-header">
+								<div>
+									<h3 class="exp-title">Software Engineer II</h3>
+									<p class="exp-company">🏢 Intuit</p>
+									<p class="exp-location">Atlanta, GA</p>
+								</div>
+								<span class="exp-date">Nov 2025 – Present</span>
+							</div>
+							<ul class="exp-bullets">
+								<li>Built customer-facing <strong>SMS and WhatsApp registration frontends in React/TypeScript</strong> on Intuit's AppFabric during migration from PHP monolith's legacy rendering, improving load time by <strong>20%</strong>, with country-specific validation for <strong>10+ international markets</strong></li>
+								<li>Engineered backend services in <strong>Java/Spring Boot, Go, and PHP</strong> exposing <strong>REST and gRPC (Twirp) APIs</strong> with <strong>Pulsar/Kafka consumers</strong>, released dark behind <strong>IXP feature flags</strong> with typed error contracts and per-account rate limiting</li>
+								<li>Worked across <strong>GCP Spanner SQL, AWS DynamoDB, and MySQL</strong>. Currently migrating data from GCP to AWS with shadow-mode dual-traffic comparison</li>
+								<li>Led live migration of inbound-message processing from <strong>Go on GCP to Spring Boot on AWS</strong>, improving latency by <strong>15%</strong> while operating daily across both clouds for zero user impact</li>
+								<li>Served in production on-call for messaging platform, triaging delivery failures with <strong>Splunk and Bugsnag</strong>, resolved TSE escalations for brand registration and delivery</li>
+								<li>Led backend delivery of multi-channel <strong>consent-management platform for SMS/WhatsApp</strong> with per-country legal copy across <strong>27 locales</strong>, server-side HTML sanitization, and typed error contracts</li>
+								<li>Reduced on-call noise and MTTR by adding <strong>PagerDuty alerting</strong> for stuck messages via <strong>GCP Cloud Functions, Wavefront, and Splunk alerts</strong></li>
+								<li>Proficient in <strong>AI-Assisted engineering with Claude Code, Cursor, OpenAI Codex, Devin</strong> using agentic workflows for feature delivery, refactors, and code reviews</li>
+								<li>Remediated <strong>stored XSS vulnerabilities</strong> in customer-facing surfaces and hardened consent-template inputs against markup injection, closing security-audit findings within SLA</li>
+								<li>Authored technical specifications for inbound processing, consent configuration, and SDK subscriptions; conducted SMS/WhatsApp API parity analysis shaping two quarters of team roadmap</li>
+							</ul>
 						</div>
 
+						<!-- FHLBank -->
 						<div class="experience-card">
-							<div class="role">Sr. Software Developer</div>
-							<div class="company">🏢 FHLBank | Pittsburgh, PA</div>
-							<div class="date">Jan 2023 – Oct 2025</div>
-							<p style="margin-top: 1em; color: var(--text-muted);">Designed microservices with Java 17, Spring Boot, and Spring Cloud. Led Spring Boot upgrade (2.7.7 → 3.2.3) and SVN-to-Git migration. Automated infrastructure with Terraform & Kubernetes, reducing production defects by <span class="highlight">15%</span>.</p>
+							<div class="exp-header">
+								<div>
+									<h3 class="exp-title">Sr. Software Developer</h3>
+									<p class="exp-company">🏢 FHLBank</p>
+									<p class="exp-location">Pittsburgh, PA</p>
+								</div>
+								<span class="exp-date">Jan 2023 – Oct 2025</span>
+							</div>
+							<ul class="exp-bullets">
+								<li>Designed and developed <strong>microservices using Java 17, Spring Boot, Spring Cloud, Hibernate, and REST APIs</strong>, improving API response time by <strong>20%</strong></li>
+								<li>Led <strong>Spring Boot upgrade from 2.7.7 to 3.2.3 and SVN-to-Git migration</strong>, enabling parallel development and simultaneous releases across teams</li>
+								<li>Contributed to on-premises to <strong>AWS migration</strong>, automating infrastructure provisioning using <strong>Terraform, CloudFormation, Docker, Kubernetes, and Helm</strong></li>
+								<li>Integrated <strong>Spring REST APIs with Angular 17</strong>, implemented token-based authentication, IAM and RBAC policies, optimized <strong>Oracle SQL queries</strong> and stored procedures</li>
+								<li>Automated <strong>CI/CD pipelines using Jenkins and Maven</strong>, conducted code reviews, mentored developers, and resolved SonarQube issues, reducing production defects by <strong>15%</strong></li>
+								<li>Drove adoption of Agile practices and established code quality standards across the development team</li>
+							</ul>
 						</div>
 
+						<!-- Philips Healthcare -->
 						<div class="experience-card">
-							<div class="role">Software Engineer II</div>
-							<div class="company">🏢 Philips Healthcare | Pittsburgh, PA</div>
-							<div class="date">Jan 2020 – Dec 2022</div>
-							<p style="margin-top: 1em; color: var(--text-muted);">Developed microservices and REST APIs using Java, Spring Boot, and React. Containerized applications with Docker, AWS EKS, and Kubernetes. Migrated legacy .NET application to Spring Boot, reducing production defects by <span class="highlight">10%</span>.</p>
+							<div class="exp-header">
+								<div>
+									<h3 class="exp-title">Software Engineer II</h3>
+									<p class="exp-company">🏢 Philips Healthcare</p>
+									<p class="exp-location">Pittsburgh, PA</p>
+								</div>
+								<span class="exp-date">Jan 2020 – Dec 2022</span>
+							</div>
+							<ul class="exp-bullets">
+								<li>Developed <strong>microservices and REST APIs using Java, Spring Boot, Spring Cloud, and Spring MVC</strong>, integrating reusable and responsive React components</li>
+								<li>Contributed to migration of legacy <strong>.NET application (DreamMapper) to Spring Boot (Care Orchestrator)</strong>, targeting <strong>25% reduction in legacy dependency</strong></li>
+								<li>Containerized and deployed microservices using <strong>Docker, AWS EKS, Kubernetes, and Helm</strong>, leveraging <strong>Istio and AWS App Mesh</strong> for traffic routing and observability</li>
+								<li>Optimized SQL queries, developed unit and integration tests using <strong>JUnit 5 and Mockito</strong>, addressed SonarQube issues through code reviews, reducing production defects by <strong>10%</strong></li>
+								<li>Collaborated with cross-functional teams to design scalable healthcare solutions serving millions of users</li>
+							</ul>
 						</div>
 
 						<!-- University Projects Section -->
 						<h2 class="section-heading" style="margin-top: 5em;">University Projects</h2>
-						<p class="section-subheading">Academic projects showcasing core CS fundamentals</p>
+						<p class="section-desc">Academic projects demonstrating core computer science principles and programming expertise</p>
 
 						<section class="posts">
 							<article>
@@ -463,21 +487,17 @@
 								<header>
 									<h2><a href="https://github.com/SaiSrikrishnaTeja/Software-Engineering">Mac Reservation System</a></h2>
 								</header>
-								<p>A fully functional web application where multiple users can register, login, and use various services. Built with modern web technologies and comprehensive user management.</p>
-								<div style="padding: 0 1.5em 1.5em 1.5em;">
-									<a href="https://github.com/SaiSrikrishnaTeja/Software-Engineering" class="button">View on GitHub</a>
-								</div>
+								<p>A fully functional web application where multiple users can register, login, and utilize various services. Features comprehensive user management, authentication mechanisms, and service provisioning capabilities with database integration.</p>
+								<a href="https://github.com/SaiSrikrishnaTeja/Software-Engineering" class="button">View on GitHub</a>
 							</article>
 
 							<article>
-								<div class="image"><img src="images/Proj2.1.PNG" alt="Olympic Data Analysis" /></div>
+								<div class="image"><img src="images/Proj2.1.PNG" alt="Olympic Data Visualization" /></div>
 								<header>
 									<h2><a href="university-projects.html#proj2">Olympic Data Visualization</a></h2>
 								</header>
-								<p>120 years of Olympic History analysis using Python & Pandas. Data mining and visualization techniques to uncover interesting patterns and insights from athlete participation data.</p>
-								<div style="padding: 0 1.5em 1.5em 1.5em;">
-									<a href="university-projects.html#proj2" class="button">Learn More</a>
-								</div>
+								<p>120 years of Olympic history analysis (1896-2016) with 271K+ records. Advanced data mining and visualization using Python and Pandas to uncover patterns in athlete participation, demographics, and medal distributions across different Olympics.</p>
+								<a href="university-projects.html#proj2" class="button">Learn More</a>
 							</article>
 
 							<article>
@@ -485,21 +505,17 @@
 								<header>
 									<h2><a href="university-projects.html#proj3">Pet Store Management</a></h2>
 								</header>
-								<p>Full-stack web application built from scratch with MVC architecture. Demonstrates complete web development lifecycle from design to deployment.</p>
-								<div style="padding: 0 1.5em 1.5em 1.5em;">
-									<a href="university-projects.html#proj3" class="button">Learn More</a>
-								</div>
+								<p>Full-stack web application built completely from scratch utilizing the Model-View-Controller (MVC) architecture pattern. Showcases end-to-end web development including database design, business logic, and user interface development.</p>
+								<a href="university-projects.html#proj3" class="button">Learn More</a>
 							</article>
 
 							<article>
-								<div class="image"><img src="images/Phonebook.jpg" alt="PhoneBook App" /></div>
+								<div class="image"><img src="images/Phonebook.jpg" alt="PhoneBook Application" /></div>
 								<header>
 									<h2><a href="university-projects.html#proj4">PhoneBook Application</a></h2>
 								</header>
-								<p>Command-line Python application for managing telephone listings. Features input validation using regex and persistent data storage capabilities.</p>
-								<div style="padding: 0 1.5em 1.5em 1.5em;">
-									<a href="university-projects.html#proj4" class="button">Learn More</a>
-								</div>
+								<p>Command-line Python application for managing telephone listings with comprehensive input validation using regular expressions. Features persistent data storage and robust error handling for managing contact information.</p>
+								<a href="university-projects.html#proj4" class="button">Learn More</a>
 							</article>
 
 							<article>
@@ -507,10 +523,8 @@
 								<header>
 									<h2><a href="university-projects.html#proj5">Client-Server Chat App</a></h2>
 								</header>
-								<p>Socket-based networking application supporting one-to-one and one-to-many messaging. Built with Tkinter GUI for both client and server components.</p>
-								<div style="padding: 0 1.5em 1.5em 1.5em;">
-									<a href="university-projects.html#proj5" class="button">Learn More</a>
-								</div>
+								<p>Socket-based networking application supporting real-time one-to-one and one-to-many messaging via central server. HTTP-encoded messages with Tkinter GUI for both client and server interfaces, demonstrating network protocol understanding.</p>
+								<a href="university-projects.html#proj5" class="button">Learn More</a>
 							</article>
 						</section>
 
@@ -547,5 +561,3 @@
 
 	</body>
 </html>
-
-
