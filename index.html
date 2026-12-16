@@ -1,35 +1,408 @@
 <!DOCTYPE HTML>
 <html>
 	<head>
-		<title>Sai Srikrishna Teja</title>
+		<title>Sai Srikrishna Teja - Software Engineer</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			/* Modern Design System */
+			:root {
+				--primary: #0066ff;
+				--accent: #00d4ff;
+				--dark: #0a0e27;
+				--darker: #05080f;
+				--text: #e8ecf1;
+				--text-muted: #a0aac0;
+				--card-bg: #111827;
+				--border: #1f2937;
+			}
+
+			body {
+				background: linear-gradient(135deg, var(--darker) 0%, var(--dark) 100%);
+				color: var(--text);
+				font-family: 'Segoe UI', Trebuchet MS, sans-serif;
+			}
+
+			#wrapper {
+				background: transparent;
+			}
+
+			/* Header */
+			#header {
+				background: rgba(10, 14, 39, 0.8);
+				backdrop-filter: blur(10px);
+				border-bottom: 1px solid var(--border);
+				padding: 1.5em 2em;
+				position: sticky;
+				top: 0;
+				z-index: 100;
+			}
+
+			#header .logo {
+				background: linear-gradient(135deg, var(--primary), var(--accent));
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+				background-clip: text;
+				font-weight: 800;
+				font-size: 1.8em;
+				letter-spacing: -0.5px;
+			}
+
+			/* Navigation */
+			#nav {
+				background: rgba(10, 14, 39, 0.8);
+				backdrop-filter: blur(10px);
+				border-bottom: 1px solid var(--border);
+				padding: 0 2em;
+			}
+
+			#nav .links {
+				gap: 3em;
+			}
+
+			#nav .links a {
+				color: var(--text-muted);
+				transition: all 0.3s ease;
+				font-weight: 500;
+				text-transform: uppercase;
+				font-size: 0.85em;
+				letter-spacing: 0.5px;
+			}
+
+			#nav .links a:hover,
+			#nav .links li.active a {
+				color: var(--accent);
+				border-bottom: 2px solid var(--accent);
+			}
+
+			/* Intro Section */
+			#intro {
+				padding: 100px 2em;
+				text-align: center;
+				background: linear-gradient(180deg, rgba(0, 102, 255, 0.1) 0%, rgba(0, 212, 255, 0.05) 100%);
+				border-bottom: 1px solid var(--border);
+			}
+
+			#intro h1 {
+				font-size: 3.5em;
+				margin-bottom: 0.5em;
+				background: linear-gradient(135deg, var(--accent), var(--primary));
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+				background-clip: text;
+				font-weight: 800;
+				letter-spacing: -1px;
+			}
+
+			#intro p {
+				font-size: 1.3em;
+				color: var(--text-muted);
+				margin-bottom: 2em;
+			}
+
+			/* Main Content */
+			#main {
+				padding: 4em 2em;
+				max-width: 1200px;
+				margin: 0 auto;
+			}
+
+			/* Featured Post */
+			.post.featured {
+				background: linear-gradient(135deg, rgba(0, 102, 255, 0.1) 0%, rgba(0, 212, 255, 0.05) 100%);
+				border: 1px solid var(--border);
+				border-radius: 12px;
+				padding: 3em;
+				margin-bottom: 4em;
+				box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+			}
+
+			.post.featured header {
+				margin-bottom: 2em;
+			}
+
+			.post.featured h2 {
+				font-size: 2.5em;
+				color: var(--text);
+				margin-bottom: 0.5em;
+			}
+
+			.post.featured h2 a {
+				color: var(--text);
+				text-decoration: none;
+			}
+
+			.post.featured h2 a:hover {
+				color: var(--accent);
+			}
+
+			.post.featured p {
+				color: var(--text-muted);
+				font-size: 1.1em;
+			}
+
+			.post.featured .image {
+				margin: 2em 0;
+				border-radius: 8px;
+				overflow: hidden;
+			}
+
+			.post.featured .image img {
+				transition: transform 0.3s ease;
+			}
+
+			.post.featured:hover .image img {
+				transform: scale(1.02);
+			}
+
+			/* Section Title */
+			.section-heading {
+				font-size: 2.5em;
+				margin: 2em 0 1em 0;
+				color: var(--text);
+				font-weight: 800;
+			}
+
+			.section-subheading {
+				color: var(--text-muted);
+				font-size: 1.1em;
+				margin-bottom: 2em;
+			}
+
+			/* Experience Cards */
+			.experience-card {
+				background: var(--card-bg);
+				border: 1px solid var(--border);
+				border-radius: 12px;
+				padding: 2em;
+				margin-bottom: 2em;
+				transition: all 0.3s ease;
+				cursor: pointer;
+			}
+
+			.experience-card:hover {
+				border-color: var(--accent);
+				box-shadow: 0 10px 40px rgba(0, 212, 255, 0.1);
+				transform: translateY(-5px);
+			}
+
+			.experience-card .role {
+				color: var(--accent);
+				font-weight: 700;
+				font-size: 1.3em;
+				margin-bottom: 0.3em;
+			}
+
+			.experience-card .company {
+				color: var(--text);
+				font-weight: 600;
+				font-size: 1.1em;
+			}
+
+			.experience-card .date {
+				color: var(--text-muted);
+				font-size: 0.9em;
+				margin-top: 0.5em;
+			}
+
+			.experience-card .highlight {
+				color: var(--accent);
+				font-weight: 600;
+			}
+
+			/* Posts Grid */
+			.posts {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+				gap: 2em;
+				margin: 3em 0;
+			}
+
+			.posts article {
+				background: var(--card-bg);
+				border: 1px solid var(--border);
+				border-radius: 12px;
+				overflow: hidden;
+				transition: all 0.3s ease;
+			}
+
+			.posts article:hover {
+				border-color: var(--accent);
+				box-shadow: 0 15px 50px rgba(0, 212, 255, 0.15);
+				transform: translateY(-8px);
+			}
+
+			.posts article .image {
+				height: 220px;
+				overflow: hidden;
+			}
+
+			.posts article .image img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				transition: transform 0.3s ease;
+			}
+
+			.posts article:hover .image img {
+				transform: scale(1.05);
+			}
+
+			.posts article header {
+				padding: 1.5em;
+				border-bottom: 1px solid var(--border);
+			}
+
+			.posts article h2 {
+				font-size: 1.3em;
+				margin: 0 0 0.5em 0;
+				color: var(--text);
+			}
+
+			.posts article h2 a {
+				color: var(--text);
+				text-decoration: none;
+			}
+
+			.posts article h2 a:hover {
+				color: var(--accent);
+			}
+
+			.posts article p {
+				color: var(--text-muted);
+				margin: 0;
+				padding: 1.5em;
+				font-size: 0.95em;
+				line-height: 1.6;
+			}
+
+			.posts .button {
+				background: linear-gradient(135deg, var(--primary), var(--accent));
+				color: white;
+				border: none;
+				padding: 0.8em 1.5em;
+				border-radius: 6px;
+				font-weight: 600;
+				transition: all 0.3s ease;
+				cursor: pointer;
+			}
+
+			.posts .button:hover {
+				transform: scale(1.05);
+				box-shadow: 0 10px 25px rgba(0, 102, 255, 0.3);
+			}
+
+			/* Button Styling */
+			.button {
+				background: linear-gradient(135deg, var(--primary), var(--accent));
+				color: white;
+				border: none;
+				padding: 0.9em 2em;
+				border-radius: 8px;
+				font-weight: 600;
+				font-size: 1em;
+				transition: all 0.3s ease;
+				cursor: pointer;
+				text-decoration: none;
+				display: inline-block;
+			}
+
+			.button:hover {
+				transform: scale(1.05);
+				box-shadow: 0 15px 40px rgba(0, 102, 255, 0.4);
+			}
+
+			.button.large {
+				padding: 1.2em 2.5em;
+				font-size: 1.1em;
+			}
+
+			/* Footer */
+			#footer {
+				background: rgba(5, 8, 15, 0.8);
+				border-top: 1px solid var(--border);
+				padding: 3em 2em;
+				margin-top: 4em;
+			}
+
+			#footer h3 {
+				color: var(--accent);
+				margin-bottom: 1em;
+			}
+
+			#footer p {
+				color: var(--text-muted);
+			}
+
+			#footer a {
+				color: var(--accent);
+				text-decoration: none;
+				transition: color 0.3s ease;
+			}
+
+			#footer a:hover {
+				color: var(--text);
+			}
+
+			.icons {
+				gap: 1.5em;
+			}
+
+			.icons a {
+				color: var(--text-muted);
+				transition: color 0.3s ease;
+			}
+
+			.icons a:hover {
+				color: var(--accent);
+			}
+
+			/* Responsive */
+			@media (max-width: 768px) {
+				#intro h1 {
+					font-size: 2.2em;
+				}
+
+				#intro p {
+					font-size: 1em;
+				}
+
+				.section-heading {
+					font-size: 1.8em;
+				}
+
+				.posts {
+					grid-template-columns: 1fr;
+				}
+
+				.post.featured {
+					padding: 1.5em;
+				}
+
+				#main {
+					padding: 2em 1em;
+				}
+			}
+		</style>
 	</head>
 	<body class="is-preload">
 
 		<!-- Wrapper -->
 			<div id="wrapper" class="fade-in">
 
-					<div id="intro">
-						<h1>My Portfolio</h1>
-						<p>A showcase of my projects, abilities and achievements.</p>
-						<ul class="actions">
-							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
-						</ul>
-					</div>
-
 				<!-- Header -->
 					<header id="header">
-						<a href="About Myself.html" class="logo">KT</a>
+						<a href="index.html" class="logo">KT</a>
 					</header>
 
 				<!-- Nav -->
 					<nav id="nav">
 						<ul class="links">
-							<li class="active"><a href="index.html">About Me</a></li>
-							<li><a href="experience.html">Professional Experience</a></li>
+							<li class="active"><a href="index.html">Home</a></li>
+							<li><a href="My CV.html">My CV</a></li>
+							<li><a href="university-projects.html">University Projects</a></li>
 						</ul>
 						<ul class="icons">
 							<li><a href="https://www.linkedin.com/in/krishna-teja-706a07139/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
@@ -37,109 +410,123 @@
 						</ul>
 					</nav>
 
+				<!-- Intro -->
+					<div id="intro">
+						<h1>Sai Srikrishna Teja</h1>
+						<p>Sr. Software Engineer | Full-Stack Developer | 6+ Years Experience</p>
+					</div>
+
 				<!-- Main -->
 					<div id="main">
 
-						<!-- Featured Post -->
-							<article class="post featured">
-								<header class="major">
-									
-									<h2><a href="#">I'm Sai Srikrishna Teja Gudimetta</a></h2>
-									<p>I am a skilled developer and technology drives me crazy.</p>
+						<!-- Professional Experience Featured -->
+						<div class="post featured">
+							<header class="major">
+								<h2>Crafting Scalable Solutions at Scale</h2>
+								<p>Currently building innovative messaging platforms at Intuit, with expertise in cloud architecture, microservices, and modern web technologies.</p>
+							</header>
+							<a href="#" class="image main"><img src="images/DSC_0096.JPG" alt="Sai Srikrishna Teja" /></a>
+						</div>
+
+						<!-- Professional Experience Section -->
+						<h2 class="section-heading">Professional Experience</h2>
+						<p class="section-subheading">6+ years building production systems that scale</p>
+
+						<div class="experience-card">
+							<div class="role">Software Engineer II</div>
+							<div class="company">🏢 Intuit | Atlanta, GA</div>
+							<div class="date">Nov 2025 – Present</div>
+							<p style="margin-top: 1em; color: var(--text-muted);">Building customer-facing <span class="highlight">SMS/WhatsApp registration frontends</span> in React/TypeScript. Engineering backend services in Java/Spring Boot and Go with gRPC APIs. Leading cloud migrations between GCP and AWS with <span class="highlight">20% load improvement</span> and <span class="highlight">15% latency reduction</span>.</p>
+						</div>
+
+						<div class="experience-card">
+							<div class="role">Sr. Software Developer</div>
+							<div class="company">🏢 FHLBank | Pittsburgh, PA</div>
+							<div class="date">Jan 2023 – Oct 2025</div>
+							<p style="margin-top: 1em; color: var(--text-muted);">Designed microservices with Java 17, Spring Boot, and Spring Cloud. Led Spring Boot upgrade (2.7.7 → 3.2.3) and SVN-to-Git migration. Automated infrastructure with Terraform & Kubernetes, reducing production defects by <span class="highlight">15%</span>.</p>
+						</div>
+
+						<div class="experience-card">
+							<div class="role">Software Engineer II</div>
+							<div class="company">🏢 Philips Healthcare | Pittsburgh, PA</div>
+							<div class="date">Jan 2020 – Dec 2022</div>
+							<p style="margin-top: 1em; color: var(--text-muted);">Developed microservices and REST APIs using Java, Spring Boot, and React. Containerized applications with Docker, AWS EKS, and Kubernetes. Migrated legacy .NET application to Spring Boot, reducing production defects by <span class="highlight">10%</span>.</p>
+						</div>
+
+						<!-- University Projects Section -->
+						<h2 class="section-heading" style="margin-top: 5em;">University Projects</h2>
+						<p class="section-subheading">Academic projects showcasing core CS fundamentals</p>
+
+						<section class="posts">
+							<article>
+								<div class="image"><img src="images/MAC.jpg" alt="Mac Reservation System" /></div>
+								<header>
+									<h2><a href="https://github.com/SaiSrikrishnaTeja/Software-Engineering">Mac Reservation System</a></h2>
 								</header>
-								<a href="#" class="image main"><img src="images/DSC_0096.JPG" alt="" /></a>
-								<ul class="actions special">
-									<li><a href="About Myself.html" class="button large">About Myself</a></li>
-								</ul>
+								<p>A fully functional web application where multiple users can register, login, and use various services. Built with modern web technologies and comprehensive user management.</p>
+								<div style="padding: 0 1.5em 1.5em 1.5em;">
+									<a href="https://github.com/SaiSrikrishnaTeja/Software-Engineering" class="button">View on GitHub</a>
+								</div>
 							</article>
 
-						<!-- Posts -->
-							<section class="posts">
-								<article>
-									<header>
-										<h2><a href="https://github.com/SaiSrikrishnaTeja/Software-Engineering">Project 1<br />
-										Mac Reservation System</a></h2>
-									</header>
-									<a href="https://github.com/SaiSrikrishnaTeja/Software-Engineering" class="image fit"><img src="images/MAC.jpg" alt="" /></a>
-									<p>A fully functional website where multiple users can register, login & use various services offered by the system.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/SaiSrikrishnaTeja/Software-Engineering" class="button">Full Story</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<h2><a href="project2.html">Project 2<br />
-											DATA VISUALIZATION USING PANDAS</a></h2>
-									</header>
-									<a href="project2.html" class="image fit"><img src="images/Proj2.1.PNG" alt="" /></a>
-									<p>In this project, I have worked on 120 years of Olympic History dataset and various interesting insights were mined.</p>
-									<ul class="actions special">
-										<li><a href="project2.html" class="button">Full Story</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<h2><a href="project3.html">Project 3<br />
-										Pet Store Management System</a></h2>
-									</header>
-									<a href="project3.html" class="image fit"><img src="images/Project3.png" alt="" /></a>
-									<p>A website fully built from scratch with MVC architecture.</p>
-									<ul class="actions special">
-										<li><a href="project3.html" class="button">Full Story</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<h2><a href="project4.html">Project 4<br />
-										PhoneBook Application</a></h2>
-									</header>
-									<a href="project4.html" class="image fit"><img src="images/Phonebook.jpg" alt="" /></a>
-									<p>To produce a command-line driven telephone listing Python that is capable of receiving and storing list of people with their fullname and telephone validates its input using regular expressions. </p>
-									<ul class="actions special">
-										<li><a href="project4.html" class="button">Full Story</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<h2><a href="project5.html">Project 5<br />
-										Client Server Chat Application using sockets</a></h2>
-									</header>
-									<a href="project5.html" class="image fit"><img src="images/ClientServer.PNG" alt="" /></a>
-									<p>Sending messages from client-client via server. Messages are encoded in HTTP and sender can send messages either to one client or multiple clients simultaneously in One-to-One mode or One-to-Many mode as per requirement. The entire application uses Tkinter GUI for Clients and Servers.</p>
-									<ul class="actions special">
-										<li><a href="project5.html" class="button">Full Story</a></li>
-									</ul>
-								</article>
-								
-							</section>
-
-						<!-- Footer -->
-							<footer>
-								<div class="pagination">
-								    <a href="index.html" class="page active">1</a>
-									<a href="project2.html" class="page">2</a>
-									<a href="project3.html" class="page">3</a>
-									<a href="project4.html" class="page">4</a>
-									<a href="project5.html" class="page">5</a>
-									
+							<article>
+								<div class="image"><img src="images/Proj2.1.PNG" alt="Olympic Data Analysis" /></div>
+								<header>
+									<h2><a href="university-projects.html#proj2">Olympic Data Visualization</a></h2>
+								</header>
+								<p>120 years of Olympic History analysis using Python & Pandas. Data mining and visualization techniques to uncover interesting patterns and insights from athlete participation data.</p>
+								<div style="padding: 0 1.5em 1.5em 1.5em;">
+									<a href="university-projects.html#proj2" class="button">Learn More</a>
 								</div>
-							</footer>
+							</article>
+
+							<article>
+								<div class="image"><img src="images/Project3.png" alt="Pet Store Management" /></div>
+								<header>
+									<h2><a href="university-projects.html#proj3">Pet Store Management</a></h2>
+								</header>
+								<p>Full-stack web application built from scratch with MVC architecture. Demonstrates complete web development lifecycle from design to deployment.</p>
+								<div style="padding: 0 1.5em 1.5em 1.5em;">
+									<a href="university-projects.html#proj3" class="button">Learn More</a>
+								</div>
+							</article>
+
+							<article>
+								<div class="image"><img src="images/Phonebook.jpg" alt="PhoneBook App" /></div>
+								<header>
+									<h2><a href="university-projects.html#proj4">PhoneBook Application</a></h2>
+								</header>
+								<p>Command-line Python application for managing telephone listings. Features input validation using regex and persistent data storage capabilities.</p>
+								<div style="padding: 0 1.5em 1.5em 1.5em;">
+									<a href="university-projects.html#proj4" class="button">Learn More</a>
+								</div>
+							</article>
+
+							<article>
+								<div class="image"><img src="images/ClientServer.PNG" alt="Chat Application" /></div>
+								<header>
+									<h2><a href="university-projects.html#proj5">Client-Server Chat App</a></h2>
+								</header>
+								<p>Socket-based networking application supporting one-to-one and one-to-many messaging. Built with Tkinter GUI for both client and server components.</p>
+								<div style="padding: 0 1.5em 1.5em 1.5em;">
+									<a href="university-projects.html#proj5" class="button">Learn More</a>
+								</div>
+							</article>
+						</section>
 
 					</div>
 
 				<!-- Footer -->
 					<footer id="footer">
-
 						<section class="split contact">
 							<section>
 								<h3>Email</h3>
 								<p><a href="mailto:gudimetta.krishnateja@outlook.com">gudimetta.krishnateja@outlook.com</a></p>
 							</section>
 							<section>
-								<h3>Social</h3>
+								<h3>Connect</h3>
 								<ul class="icons alt">
 									<li><a href="https://twitter.com/iamKT0710" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
-									<li><a href="https://www.facebook.com/krishna.teja.0710/" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
 									<li><a href="https://www.linkedin.com/in/krishna-teja-706a07139/" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
 									<li><a href="https://github.com/SaiSrikrishnaTeja" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
 								</ul>

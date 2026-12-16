@@ -1,0 +1,228 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>My CV - Sai Srikrishna Teja</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			:root {
+				--primary: #0066ff;
+				--accent: #00d4ff;
+				--dark: #0a0e27;
+				--darker: #05080f;
+				--text: #e8ecf1;
+				--text-muted: #a0aac0;
+				--card-bg: #111827;
+				--border: #1f2937;
+			}
+
+			body {
+				background: linear-gradient(135deg, var(--darker) 0%, var(--dark) 100%);
+				color: var(--text);
+				font-family: 'Segoe UI', Trebuchet MS, sans-serif;
+			}
+
+			#wrapper {
+				background: transparent;
+			}
+
+			#header {
+				background: rgba(10, 14, 39, 0.8);
+				backdrop-filter: blur(10px);
+				border-bottom: 1px solid var(--border);
+				padding: 1.5em 2em;
+				position: sticky;
+				top: 0;
+				z-index: 100;
+			}
+
+			#header .logo {
+				background: linear-gradient(135deg, var(--primary), var(--accent));
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+				background-clip: text;
+				font-weight: 800;
+				font-size: 1.8em;
+			}
+
+			#nav {
+				background: rgba(10, 14, 39, 0.8);
+				backdrop-filter: blur(10px);
+				border-bottom: 1px solid var(--border);
+				padding: 0 2em;
+			}
+
+			#nav .links a {
+				color: var(--text-muted);
+				transition: all 0.3s ease;
+				font-weight: 500;
+				text-transform: uppercase;
+				font-size: 0.85em;
+			}
+
+			#nav .links a:hover,
+			#nav .links li.active a {
+				color: var(--accent);
+				border-bottom: 2px solid var(--accent);
+			}
+
+			#main {
+				padding: 4em 2em;
+				max-width: 1000px;
+				margin: 0 auto;
+			}
+
+			.cv-container {
+				background: var(--card-bg);
+				border: 1px solid var(--border);
+				border-radius: 12px;
+				padding: 3em;
+				box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+			}
+
+			.cv-title {
+				text-align: center;
+				margin-bottom: 2.5em;
+			}
+
+			.cv-title h1 {
+				font-size: 2.5em;
+				margin-bottom: 0.5em;
+				background: linear-gradient(135deg, var(--accent), var(--primary));
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+				background-clip: text;
+				font-weight: 800;
+			}
+
+			.cv-title p {
+				color: var(--text-muted);
+				font-size: 1.1em;
+			}
+
+			.cv-frame {
+				border-radius: 8px;
+				overflow: hidden;
+				border: 1px solid var(--border);
+				box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
+			}
+
+			#footer {
+				background: rgba(5, 8, 15, 0.8);
+				border-top: 1px solid var(--border);
+				padding: 3em 2em;
+				margin-top: 4em;
+			}
+
+			#footer h3 {
+				color: var(--accent);
+				margin-bottom: 1em;
+			}
+
+			#footer a {
+				color: var(--accent);
+				text-decoration: none;
+				transition: color 0.3s ease;
+			}
+
+			#footer a:hover {
+				color: var(--text);
+			}
+
+			.icons a {
+				color: var(--text-muted);
+				transition: color 0.3s ease;
+			}
+
+			.icons a:hover {
+				color: var(--accent);
+			}
+
+			@media (max-width: 768px) {
+				.cv-container {
+					padding: 1.5em;
+				}
+
+				.cv-title h1 {
+					font-size: 1.8em;
+				}
+
+				#main {
+					padding: 2em 1em;
+				}
+			}
+		</style>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper" class="fade-in">
+
+				<!-- Header -->
+					<header id="header">
+						<a href="index.html" class="logo">KT</a>
+					</header>
+
+				<!-- Nav -->
+					<nav id="nav">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li class="active"><a href="My CV.html">My CV</a></li>
+							<li><a href="university-projects.html">University Projects</a></li>
+						</ul>
+						<ul class="icons">
+							<li><a href="https://www.linkedin.com/in/krishna-teja-706a07139/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/SaiSrikrishnaTeja" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+
+						<div class="cv-container">
+							<div class="cv-title">
+								<h1>My Resume</h1>
+								<p>Complete professional background, qualifications, and certifications</p>
+							</div>
+
+							<div class="cv-frame">
+								<iframe src="Sai SrikrishnaTeja.pdf" width="100%" height="1200px" style="border: none; background: white;">
+								</iframe>
+							</div>
+						</div>
+
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<section class="split contact">
+							<section>
+								<h3>Email</h3>
+								<p><a href="mailto:gudimetta.krishnateja@outlook.com">gudimetta.krishnateja@outlook.com</a></p>
+							</section>
+							<section>
+								<h3>Connect</h3>
+								<ul class="icons alt">
+									<li><a href="https://twitter.com/iamKT0710" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
+									<li><a href="https://www.linkedin.com/in/krishna-teja-706a07139/" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/SaiSrikrishnaTeja" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+								</ul>
+							</section>
+						</section>
+					</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
